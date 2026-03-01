@@ -1,0 +1,8 @@
+Video URL:
+https://wmister683.github.io/player/?list=https://raw.githubusercontent.com/wmister683/6b7db5d267521100/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://wmister683.github.io/player/?list=https://raw.githubusercontent.com/wmister683/6b7db5d267521100/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (New Subtitle): https://user-images.lasyhost.tech/subtitles/af079e76c8ade52efd99ce5cc805e7d5.srt
